@@ -1,0 +1,15 @@
+cohort_id,description,k_success,n_total,pct_success,null_p0,binom_p_two_sided,binom_p_one_sided,notes
+CLAGN_ALL_20_TURNON,All radio-quiet Changing-Look AGNs (17 Turn-On vs 3 Turn-Off),17,20,85.0,0.5,0.002577,0.001288,Exact binomial test vs 50/50 symmetry
+CLAGN_ERASS1_WEST_16_TURNON,Strictly eRASS1-detected Western-hemisphere RQ CL-AGNs (Turn-On vs Turn-Off),13,16,81.25,0.5,0.021271,0.010635,l >= 180 deg eRASS1 public footprint (2020 epoch)
+CLAGN_NON_ERASS1_EAST_4_TURNON,Eastern-hemisphere RQ CL-AGNs outside public eRASS1 footprint,4,4,100.0,0.5,0.125,0.0625,l < 180 deg; Gaia DR4 G<=19.5 & zscore>=0.90 boost
+ALL_30_NET_BRIGHTENING,All 30 three-survey non-Milliquas AGNs & blazars with net Gaia brightening (net_dG < 0),22,30,73.33,0.5,0.016125,0.008062,22 net brighten vs 8 net fade
+ALL_30_BLUER_WHEN_BRIGHTER,Three-survey AGNs exhibiting Bluer-When-Brighter color track (Delta(BP-RP) < 0),28,30,93.33,0.5,1e-06,0.0,Classic thermal accretion-disk signature
+ALL_30_NEOWISE_10YR_ECHO,"Three-survey AGNs confirmed with 10-yr NEOWISE-R mid-IR dust echoes (14-24 clean visits, dW1=0.46-1.57 mag)",29,30,96.67,0.5,0.0,0.0,29/30 (96.7%); only 5015145251826877184 lacks clean NEOWISE visits
+ALL_30_STERN_BOUNDARY_CROSSERS,Three-survey AGNs physically crossing Stern W1-W2=0.80 torus boundary in NEOWISE-R,13,30,43.33,0.5,0.584665,0.819203,min(W1-W2)<0.75 and max(W1-W2)>=0.85
+ALL_30_RADIO_QUIET_STRICT,"Strictly radio-quiet across NVSS (20""), FIRST (15""), and SUMSS (20"")",26,30,86.67,0.5,5.9e-05,3e-05,26 RQ AGNs vs 4 radio-detected blazars
+ALL_30_RADIO_LOUD_BLAZARS,Radio-detected (NVSS/FIRST/SUMSS) flaring blazars in 30-source sample,4,30,13.33,0.5,5.9e-05,0.999996,2 eRASS1+radio + 2 Eastern-hem radio
+WEST_HEM_ERASS1_W4_23,eRASS1 X-ray detection rate in Western Galactic hemisphere (l>=180) inside 30-source sample,23,23,100.0,0.5,0.0,0.0,100% X-ray detection inside eRASS1 footprint
+WEST_HEM_ERASS1_EX70,eRASS1 X-ray detection rate in Western Galactic hemisphere across all 70 extreme-amp AGNs,37,38,97.37,0.5,0.0,0.0,37/38 (97.4%) extreme-amp AGNs detected in eRASS1
+ZQSOC_ACCURACY_ALL_MQ_104,Gaia DR4 z_qsoc agreement within |dz|<=0.5 against all 104 Milliquas matches with z,101,104,97.12,0.5,0.0,0.0,"Median |dz|=0.0110, NMAD=0.0050"
+ZQSOC_ACCURACY_HIGHZ_GE2P5,Gaia DR4 z_qsoc agreement within |dz|<=0.5 at z_qsoc >= 2.5,70,71,98.59,0.5,0.0,0.0,70/71 (98.59%); sole outlier FBQS J2347-1037
+ZQSOC_ACCURACY_STRICT_SPEC_99,Gaia DR4 z_qsoc agreement within |dz|<=0.5 against strictly spectroscopic Milliquas,98,99,98.99,0.5,0.0,0.0,Excludes 2 WISEA type-X photometric z=1.00 placeholders

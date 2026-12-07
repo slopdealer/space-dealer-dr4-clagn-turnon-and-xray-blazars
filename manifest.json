@@ -1,0 +1,69 @@
+{
+  "study_id": "AS-042",
+  "title": "Synchronized 66-Month Gaia DR4 EpochPhotometry, 10-Year NEOWISE-R Dust Echoes, and ZTF DR23 Discovery of Twenty Non-Milliquas eROSITA eRASS1 Changing-Look AGNs (85% Turn-On Asymmetry), Four Flaring Radio/X-Ray Blazars, and the 97.1% Gaia DR4 z_qsoc Accuracy Audit",
+  "author": "Sean Russell (Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia)",
+  "generated_utc": "2026-12-07T18:45:33Z",
+  "file_count": 12,
+  "files": [
+    {
+      "path": ".zenodo.json",
+      "bytes": 3121,
+      "sha256": "3e23e5cf01b7b48a29d361f34a5885723a9743e6a03ddbb32ec6cc7a9b99a231"
+    },
+    {
+      "path": "CITATION.cff",
+      "bytes": 861,
+      "sha256": "dec145596991dd35d84e5db0bda453bb3152a83909561813cea138bff10c3e80"
+    },
+    {
+      "path": "figures/fig1_erass1_turnon_asymmetry_and_zqsoc_audit.png",
+      "bytes": 1197123,
+      "sha256": "bbb39e253d970de72f6570a9dba9652f8393fe263424100a1d5dc6ff40706029"
+    },
+    {
+      "path": "figures/fig2_joint_gaia_ztf_neowise_reverberation_gallery.png",
+      "bytes": 1878037,
+      "sha256": "e129118053beb61c0a3c81c6417479583e290571b46eb6d8529660b94fb26379"
+    },
+    {
+      "path": "figures/gold12_agn_blazar_cutout_sheet.png",
+      "bytes": 3043281,
+      "sha256": "1c637d00399159d6c7e76ce17c9413d8ebb17ce2d1e1417233583ec822cb433d"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1138,
+      "sha256": "54889e8dc58429e9e9b8c21ccd831db22972f9009477d0301e287ecc8674b131"
+    },
+    {
+      "path": "README.md",
+      "bytes": 6505,
+      "sha256": "75c50657848240722c579417c38560f760af6bd64728689208f2138f6473091d"
+    },
+    {
+      "path": "tables/as042_30_nonmq_three_survey_agn.csv",
+      "bytes": 15867,
+      "sha256": "c62785833a1f0c08014635953286f20f1d2079b94911fc7868d366f6ea83419c"
+    },
+    {
+      "path": "tables/as042_highz_150_zqsoc_audit.csv",
+      "bytes": 80742,
+      "sha256": "5d885bf3933ace0413f463f88652fc6457e2f65a04b6f05372083dbe6be7ffc6"
+    },
+    {
+      "path": "tables/as042_turnon_asymmetry_stats.csv",
+      "bytes": 2597,
+      "sha256": "f3e056d41b0373201d2793b76fffaf0c01e717848a8bb2bf2b8ee65214f4a07f"
+    },
+    {
+      "path": "tables/gold12_clagn_turnon_and_xray_blazars.csv",
+      "bytes": 11113,
+      "sha256": "034aa47c277bab295339d4b202511c36ff95749fc24b2f18fd9da700c5973c2a"
+    },
+    {
+      "path": "verify_as042.py",
+      "bytes": 16407,
+      "sha256": "c0ea6a4918640cd0850e43cfdab962ca4ef7203c0a48b00b4987e7fd91bebc5b"
+    }
+  ]
+}

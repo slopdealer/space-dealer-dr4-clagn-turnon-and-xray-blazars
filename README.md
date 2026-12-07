@@ -1,0 +1,45 @@
+# Synchronized 66-Month Gaia DR4 EpochPhotometry, 10-Year NEOWISE-R Dust Echoes, and ZTF DR23 Discovery of Twenty Non-Milliquas eROSITA eRASS1 Changing-Look AGNs (85% Turn-On Asymmetry), Four Flaring Radio/X-Ray Blazars, and the 97.1% Gaia DR4 z_qsoc Accuracy Audit (AS-042)
+
+**Author:** Sean Russell (Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia)  
+**Study ID:** AS-042  
+**Paper URL:** `https://slopdealer.com/research/papers/as-042/`  
+**License:** MIT
+
+## Overview
+
+Open-data publication archive for Space Dealer Astronomy Study **AS-042**: a multi-archive investigation of **`1,212`** high-redshift and extreme-amplitude Gaia DR4 `qso_candidates` (`150` deeply audited across `Milliquas v8`, `Roma-BZCAT`, `Veron-Cetty`, `SDSS DR18`, `NED`, `SIMBAD`, `AAVSO VSX`, `NVSS 20"`, `FIRST 15"`, `SUMSS 20"`, `ROSAT RASS`, and `eROSITA eRASS1`; zero overlap with the `156`-ID Space Dealer Published Discovery Registry), combining **`32 / 32` (`100%`) live 66-month ESA Gaia DR4 Cloud-Parquet `EpochPhotometry` light curves**, **`31 / 32` (`29 / 30` variable AGNs) 10-year IRSA `NEOWISE-R` mid-infrared dust-echo curves (`2014-2024`)**, **`22 / 32` live IRSA `ZTF DR23` multi-band light curves (`2018-2025`, `18,962` clean epochs on the `30`-target cohort)**, **`15"` Gaia DR4 neighbor isolation cones**, **OpenAlex/arXiv novelty audits**, and **`30" x 30"` full-color `LS-DR10` host-galaxy cutouts (`12 / 12` Gold non-blank, `min pixel_std = 18.55`)**.
+
+## Headline Findings
+
+1. **97.1% Gaia DR4 `z_qsoc` Accuracy Audit (`N = 150`) & `gmag_qsoc` Schema Trap:**
+   - Across `104` `Milliquas v8` matches with redshift (`105` total Milliquas hits), Gaia DR4 `z_qsoc` achieves **`97.12%` (`101 / 104`)** agreement within `|dz| <= 0.5` (`median |dz| = 0.0110`, `sigma_NMAD = 0.0050`), **`98.59%` (`70 / 71`)** at `z_qsoc >= 2.5`, and **`98.99%` (`98 / 99`)** on strictly spectroscopic Milliquas redshifts, with only `1 / 150` (`0.67%`) stellar interloper (`DR4 382121144381932416`).
+   - Two of the three nominal `|dz| > 0.5` outliers (`4851325818948293504`, `1100701539876172032`) are Milliquas `type = 'X'` `WISEA` photometric `z = 1.000` placeholders (with `NED` independently backing Gaia on `1100701539876172032`); the sole high-z spectroscopic alias is `FBQS J2347-1037` (`DR4 2434544113715596800`, `C III] 1909 -> Ly-alpha 1216`).
+   - Documents the critical `gaiadr4.qso_candidates.gmag_qsoc` absolute-magnitude schema trap across all `1,212` parent rows (`M_G = -20.1` to `-32.8`, median `-29.07`, never apparent `G`).
+2. **85.0% (`17 / 20`) Changing-Look AGN Turn-On Asymmetry & Three-Survey Dust Reverberation:**
+   - Across `30` non-Milliquas, non-BZCAT extreme-amplitude AGNs (`Abbe = 0.0064-0.0852`), `26 / 30` are strictly radio-quiet (`0` NVSS `20"`, `0` FIRST `15"`, `0` SUMSS `20"`), **`28 / 30` (`93.3%`, `p = 9.0e-7`)** show Bluer-When-Brighter tracks (`Delta(BP-RP) = -0.25` to `-0.75 mag`), **`29 / 30` (`96.7%`)** show `Delta W1 = 0.46-1.57 mag` 10-year `NEOWISE-R` dust echoes (`13 / 30` crossing the Stern `W1 - W2 = 0.80` torus threshold), and `eRASS1` detects `23 / 23` (`100%`) in the Western Galactic hemisphere (`37 / 38 = 97.4%` across all `70` extreme-amplitude AGNs).
+   - Within the `20` radio-quiet changing-look transitions, **`17 / 20` (`85.0%`) are Turn-Ons vs. `3 / 20` (`15.0%`) Turn-Offs (`exact binomial p_2sided = 0.00258`, `p_1sided = 0.00129`)**, with `13 / 16` (`81.25%`, `p = 0.0213`) inside the `Dec 2019 - Jun 2020` `eRASS1` footprint.
+   - Joint 11-year optical vs. 10-year `NEOWISE-R` `ICCF` reverberation lags (`r_max = 0.880-0.984`) cleanly separate parsec-scale dust tori across all `25` NEOWISE-confirmed radio-quiet AGNs (**`tau_rest = 88-321 d`, median `171 d`; `R_torus = 0.074-0.270 pc`**) from near-zero-lag co-spatial synchrotron jet emission in flaring X-ray/radio BL Lac **`DR4 3907304067554900480` (`RX J1223.1+1100`, `z_spec = 1.46`, `eRASS1 = 8.72e-12`, `Delta W1 = 1.57 mag`, `tau_rest = 15.0 +/- 7.6 d`)**.
+3. **Flagship Changing-Look AGNs, Flat-Spectrum Blazar, and High-z Control Quasars:**
+   - Flagship Turn-On **`DR4 678958600634951424`** (`-1.61 mag` Gaia, `1,352` ZTF ep, `tau_rest = 214 +/- 27 d`, `r = 0.984`), brightest `G = 17.62` **`DR4 3480585627744747008`** (`eRASS1 = 2.22e-12`, `z_spec = 0.208`, `tau_rest = 273 +/- 35 d`), flagship `eRASS1` Turn-Off + `2022-2024` MIR rebound **`DR4 4937805599632291456`** (`+1.40 mag`, `Delta W1 = 1.38 mag`, `tau_rest = 321 d`), full 11-year cycle **`DR4 4219289117550744064`** (`2.13 mag` Gaia/ZTF, `tau_rest = 173 +/- 21 d`), brand-new uncatalogued flat-spectrum radio+X-ray blazar **`DR4 2883831365422878592`** (`NVSS 45.4 + SUMSS 52.8 mJy`, `alpha = -0.30`, `eRASS1 = 3.62e-13`), reclassified SIMBAD `CV?` radio blazar **`DR4 4605069608427219968`** (`z = 0.378`, `2,762` ZTF ep), and bright non-Milliquas high-z quasars **`DR4 2584470667420779392`** (`G = 16.75, z = 2.80`) and **`DR4 1097272133045271296`** (`G = 17.33, z = 3.16`).
+
+## Archive Contents
+
+- `tables/gold12_clagn_turnon_and_xray_blazars.csv`: Gold 12 visually verified portfolio with Sky Atlas columns, multi-survey Gaia DR4, NEOWISE-R, ZTF DR23, eRASS1, NVSS/FIRST/SUMSS, ICCF lags, isolation, novelty, and `LS-DR10` cutout metrics.
+- `tables/as042_30_nonmq_three_survey_agn.csv`: All `30` three-survey Gaia DR4 + NEOWISE-R + ZTF DR23 verified non-Milliquas AGNs and blazars.
+- `tables/as042_highz_150_zqsoc_audit.csv`: Complete `150`-source multi-archive cross-match and Gaia DR4 `z_qsoc` accuracy + `gmag_qsoc` audit table.
+- `tables/as042_turnon_asymmetry_stats.csv`: Cohort statistics, exact binomial turn-on tests, Bluer-When-Brighter rates, `eRASS1` completeness, and radio/X-ray splits.
+- `figures/fig1_erass1_turnon_asymmetry_and_zqsoc_audit.png`: 300-DPI 2-panel Turn-On asymmetry & Bluer-When-Brighter plane + `z_qsoc` accuracy & `gmag_qsoc` trap audit.
+- `figures/fig2_joint_gaia_ztf_neowise_reverberation_gallery.png`: 300-DPI 6-panel 11-year (`2014-2025`) synchronized Gaia DR4 + ZTF DR23 + NEOWISE-R reverberation light-curve gallery.
+- `figures/gold12_agn_blazar_cutout_sheet.png`: 300-DPI 12-panel `30" x 30"` `LS-DR10` color host-galaxy cutout contact sheet.
+- `verify_as042.py`: Standalone zero-dependency Python 3 verification suite (`16/16 PASS`).
+- `manifest.json`: LF-normalized SHA-256 checksum manifest.
+
+## Reproducibility Verification
+
+Run the standalone pure-stdlib verifier from this directory:
+
+```bash
+python verify_as042.py
+```
+
+Expected result: `SUMMARY: 16/16 PASS`.

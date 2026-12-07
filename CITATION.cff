@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+title: "Synchronized 66-Month Gaia DR4 EpochPhotometry, 10-Year NEOWISE-R Dust Echoes, and ZTF DR23 Discovery of Twenty Non-Milliquas eROSITA eRASS1 Changing-Look AGNs (85% Turn-On Asymmetry), Four Flaring Radio/X-Ray Blazars, and the 97.1% Gaia DR4 z_qsoc Accuracy Audit (AS-042)"
+message: "If you use these Gaia DR4 / NEOWISE-R / ZTF changing-look AGN catalogs, dust-torus reverberation lag measurements, z_qsoc accuracy audits, or verification scripts, please cite this study."
+type: dataset
+authors:
+  - family-names: Russell
+    given-names: Sean
+    affiliation: "Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia"
+date-released: 2026-12-07
+version: 1.0.0
+license: MIT
+url: "https://slopdealer.com/research/papers/as-042/"
+repository-code: "https://github.com/slopdealer/space-dealer-dr4-clagn-turnon-and-xray-blazars"
