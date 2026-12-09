@@ -7,13 +7,13 @@
   "files": [
     {
       "path": ".zenodo.json",
-      "bytes": 2946,
-      "sha256": "9984118adb84082e71d7cf7348f777f82450f254191b9be21afc48dc29a464cf"
+      "bytes": 1827,
+      "sha256": "d3d5d8e6dcb0431078596dea6054c63e45f9e684af10f1f660da9a0ea5de2ecf"
     },
     {
       "path": "CITATION.cff",
       "bytes": 696,
-      "sha256": "b80a8d3ad00615b7218fa8b0653eae989c2e967c443e91a500ae19eff4e237fe"
+      "sha256": "9b0d0ffc95c9488cfc38271c65a1c01e748318721ce553519baa1935984df046"
     },
     {
       "path": "figures/fig1_erass1_turnon_asymmetry_and_zqsoc_audit.png",
