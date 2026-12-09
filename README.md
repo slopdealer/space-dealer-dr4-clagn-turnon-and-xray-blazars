@@ -9,6 +9,8 @@
 
 > **Correction notice (9 December 2026).** 3 objects are relabelled after a SIMBAD re-check; prior designations are credited for 4 catalogued objects. See the [notice at the end of this file](#correction-notice-9-december-2026) and `tables/prior_identifications_20261209.csv`. The text, tables and figures of this release are otherwise unchanged, and the archived Zenodo record predates this notice.
 
+> **Standard checks notice (9 December 2026).** A note is added for 1 object. See the [notice in this file](#standard-checks-notice-9-december-2026) and `tables/standard_checks_20261209.csv`. The text, tables and figures of this release are otherwise unchanged, and the archived Zenodo record predates this notice.
+
 ## Overview
 
 Open-data publication archive for Space Dealer Astronomy Study **AS-042**: a multi-archive investigation of **`1,212`** high-redshift and extreme-amplitude Gaia DR4 `qso_candidates` (`150` deeply audited across `Milliquas v8`, `Roma-BZCAT`, `Veron-Cetty`, `SDSS DR18`, `NED`, `SIMBAD`, `AAVSO VSX`, `NVSS 20"`, `FIRST 15"`, `SUMSS 20"`, `ROSAT RASS`, and `eROSITA eRASS1`; zero overlap with the `156`-ID Space Dealer Published Discovery Registry), combining **`32 / 32` (`100%`) live 66-month ESA Gaia DR4 Cloud-Parquet `EpochPhotometry` light curves**, **`31 / 32` (`29 / 30` variable AGNs) 10-year IRSA `NEOWISE-R` mid-infrared dust-echo curves (`2014-2024`)**, **`22 / 32` live IRSA `ZTF DR23` multi-band light curves (`2018-2025`, `18,962` clean epochs on the `30`-target cohort)**, **`15"` Gaia DR4 neighbor isolation cones**, **OpenAlex/arXiv novelty audits**, and **`30" x 30"` full-color `LS-DR10` host-galaxy cutouts (`12 / 12` Gold non-blank, `min pixel_std = 18.55`)**.
@@ -61,6 +63,14 @@ An error was found in the automated SIMBAD lookup used across this programme: it
 | `4937805599632291456` | SD-CLAGN J0209-4958 | Gaia DR3 4937805599632291456 | active galactic nucleus | 1 | Status unchanged. |
 | `6482533026214592896` | SD-CLAGN J2049-4656 | Gaia DR3 6482533026214592896 | active galactic nucleus | 1 | Status unchanged. |
 | `1097272133045271296` | SD-QSO J0821+6841 | Gaia DR3 1097272133045271296 | active galactic nucleus | 1 | Status unchanged. |
+
+## Standard checks notice (9 December 2026)
+
+Every catalogue object of this programme has been re-examined with a set of standard astronomical checks: orbit and velocity consistency, lens geometry, contamination of the image by neighbouring sources, and comparison with catalogues published by other groups. 1 object of this study is affected: for **1** a note is added and the status is unchanged. The text, tables and figures of this release are otherwise unchanged from the original publication. Machine-readable copy: `tables/standard_checks_20261209.csv`. The corrected object catalogue is at https://slopdealer.com/research/catalog/.
+
+| Gaia DR4 source ID | Name in this study | Status | Note |
+| --- | --- | --- | --- |
+| `3480585627744747008` | SD-CLAGN J1143-2946 | Unchanged: Under Review (Known Object) | This AGN at redshift 0.209 was identified by the UV-bright Quasar Survey (AJ 152, 25, 2016) and its brightening was flagged as Gaia alert Gaia16aob (A&A 652, A76, 2021). The object is called changing-look but there is no archival spectrum; the standard needs two spectra showing a broad-line change above 3 sigma. The Gaia redshift z = 0.209 is unreliable (flags = 8) yet it is quoted as the redshift, so no luminosity, rest-frame lag or radius may be built on it. A neighbouring Gaia source lies 2.33 arcsec away (2.5 mag fainter), close enough for blended light to affect this object's photometry. |
 
 ## Acknowledgements
 
