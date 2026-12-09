@@ -1,4 +1,6 @@
-# Synchronized 66-Month Gaia DR4 EpochPhotometry, 10-Year NEOWISE-R Dust Echoes, and ZTF DR23 Discovery of Twenty Non-Milliquas eROSITA eRASS1 Changing-Look AGNs (85% Turn-On Asymmetry), Four Flaring Radio/X-Ray Blazars, and the 97.1% Gaia DR4 z_qsoc Accuracy Audit (AS-042)
+# Large Optical Changes in Twenty eRASS1 AGN, Four Blazars, and a Check of Gaia DR4 Quasar Redshifts (AS-042)
+
+> **Wording revised 9 December 2026.** The title and summary now state what was measured and credit earlier work. Earlier archived versions keep the title they were published under.
 
 **Author:** Sean Russell (Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia)  
 **Study ID:** AS-042  
@@ -22,7 +24,7 @@ Open-data publication archive for Space Dealer Astronomy Study **AS-042**: a mul
    - Within the `20` radio-quiet changing-look transitions, **`17 / 20` (`85.0%`) are Turn-Ons vs. `3 / 20` (`15.0%`) Turn-Offs (`exact binomial p_2sided = 0.00258`, `p_1sided = 0.00129`)**, with `13 / 16` (`81.25%`, `p = 0.0213`) inside the `Dec 2019 - Jun 2020` `eRASS1` footprint.
    - Joint 11-year optical vs. 10-year `NEOWISE-R` `ICCF` reverberation lags (`r_max = 0.880-0.984`) cleanly separate parsec-scale dust tori across all `25` NEOWISE-confirmed radio-quiet AGNs (**`tau_rest = 88-321 d`, median `171 d`; `R_torus = 0.074-0.270 pc`**) from near-zero-lag co-spatial synchrotron jet emission in flaring X-ray/radio BL Lac **`DR4 3907304067554900480` (`RX J1223.1+1100`, `z_spec = 1.46`, `eRASS1 = 8.72e-12`, `Delta W1 = 1.57 mag`, `tau_rest = 15.0 +/- 7.6 d`)**.
 3. **Flagship Changing-Look AGNs, Flat-Spectrum Blazar, and High-z Control Quasars:**
-   - Flagship Turn-On **`DR4 678958600634951424`** (`-1.61 mag` Gaia, `1,352` ZTF ep, `tau_rest = 214 +/- 27 d`, `r = 0.984`), brightest `G = 17.62` **`DR4 3480585627744747008`** (`eRASS1 = 2.22e-12`, `z_spec = 0.208`, `tau_rest = 273 +/- 35 d`), flagship `eRASS1` Turn-Off + `2022-2024` MIR rebound **`DR4 4937805599632291456`** (`+1.40 mag`, `Delta W1 = 1.38 mag`, `tau_rest = 321 d`), full 11-year cycle **`DR4 4219289117550744064`** (`2.13 mag` Gaia/ZTF, `tau_rest = 173 +/- 21 d`), brand-new uncatalogued flat-spectrum radio+X-ray blazar **`DR4 2883831365422878592`** (`NVSS 45.4 + SUMSS 52.8 mJy`, `alpha = -0.30`, `eRASS1 = 3.62e-13`), reclassified SIMBAD `CV?` radio blazar **`DR4 4605069608427219968`** (`z = 0.378`, `2,762` ZTF ep), and bright non-Milliquas high-z quasars **`DR4 2584470667420779392`** (`G = 16.75, z = 2.80`) and **`DR4 1097272133045271296`** (`G = 17.33, z = 3.16`).
+   - Flagship Turn-On **`DR4 678958600634951424`** (`-1.61 mag` Gaia, `1,352` ZTF ep, `tau_rest = 214 +/- 27 d`, `r = 0.984`), brightest `G = 17.62` **`DR4 3480585627744747008`** (`eRASS1 = 2.22e-12`, `z_spec = 0.208`, `tau_rest = 273 +/- 35 d`), flagship `eRASS1` Turn-Off + `2022-2024` MIR rebound **`DR4 4937805599632291456`** (`+1.40 mag`, `Delta W1 = 1.38 mag`, `tau_rest = 321 d`), full 11-year cycle **`DR4 4219289117550744064`** (`2.13 mag` Gaia/ZTF, `tau_rest = 173 +/- 21 d`), known WISE candidate blazar (Swift J055137.6-381713) **`DR4 2883831365422878592`** (`NVSS 45.4 + SUMSS 52.8 mJy`, `alpha = -0.30`, `eRASS1 = 3.62e-13`), reclassified SIMBAD `CV?` radio blazar **`DR4 4605069608427219968`** (`z = 0.378`, `2,762` ZTF ep), and bright non-Milliquas high-z quasars **`DR4 2584470667420779392`** (`G = 16.75, z = 2.80`) and **`DR4 1097272133045271296`** (`G = 17.33, z = 3.16`).
 
 ## Archive Contents
 
@@ -59,3 +61,7 @@ An error was found in the automated SIMBAD lookup used across this programme: it
 | `4937805599632291456` | SD-CLAGN J0209-4958 | Gaia DR3 4937805599632291456 | active galactic nucleus | 1 | Status unchanged. |
 | `6482533026214592896` | SD-CLAGN J2049-4656 | Gaia DR3 6482533026214592896 | active galactic nucleus | 1 | Status unchanged. |
 | `1097272133045271296` | SD-QSO J0821+6841 | Gaia DR3 1097272133045271296 | active galactic nucleus | 1 | Status unchanged. |
+
+## Acknowledgements
+
+This work uses public data from the European Space Agency mission Gaia, processed by the Gaia Data Processing and Analysis Consortium (DPAC); the eROSITA all-sky survey (eRASS1) on the Spectrum-Roentgen-Gamma mission; the WISE and NEOWISE missions, with data from the NASA/IPAC Infrared Science Archive; the Two Micron All Sky Survey; the Zwicky Transient Facility; the SIMBAD database and the VizieR catalogue service, operated at CDS, Strasbourg; the AAVSO International Variable Star Index (VSX); the DESI Legacy Imaging Surveys; the Sloan Digital Sky Survey; the NVSS, FIRST, VLASS and LoTSS radio surveys; the Million Quasars catalogue (Milliquas). Earlier designations and papers for individual objects are credited in the tables and notes above.
