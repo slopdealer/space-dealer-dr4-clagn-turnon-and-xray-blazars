@@ -5,6 +5,8 @@
 **Paper URL:** `https://slopdealer.com/research/papers/as-042/`  
 **License:** MIT
 
+> **Correction notice (9 December 2026).** 3 objects are relabelled after a SIMBAD re-check; prior designations are credited for 4 catalogued objects. See the [notice at the end of this file](#correction-notice-9-december-2026) and `tables/prior_identifications_20261209.csv`. The text, tables and figures of this release are otherwise unchanged, and the archived Zenodo record predates this notice.
+
 ## Overview
 
 Open-data publication archive for Space Dealer Astronomy Study **AS-042**: a multi-archive investigation of **`1,212`** high-redshift and extreme-amplitude Gaia DR4 `qso_candidates` (`150` deeply audited across `Milliquas v8`, `Roma-BZCAT`, `Veron-Cetty`, `SDSS DR18`, `NED`, `SIMBAD`, `AAVSO VSX`, `NVSS 20"`, `FIRST 15"`, `SUMSS 20"`, `ROSAT RASS`, and `eROSITA eRASS1`; zero overlap with the `156`-ID Space Dealer Published Discovery Registry), combining **`32 / 32` (`100%`) live 66-month ESA Gaia DR4 Cloud-Parquet `EpochPhotometry` light curves**, **`31 / 32` (`29 / 30` variable AGNs) 10-year IRSA `NEOWISE-R` mid-infrared dust-echo curves (`2014-2024`)**, **`22 / 32` live IRSA `ZTF DR23` multi-band light curves (`2018-2025`, `18,962` clean epochs on the `30`-target cohort)**, **`15"` Gaia DR4 neighbor isolation cones**, **OpenAlex/arXiv novelty audits**, and **`30" x 30"` full-color `LS-DR10` host-galaxy cutouts (`12 / 12` Gold non-blank, `min pixel_std = 18.55`)**.
@@ -43,3 +45,17 @@ python verify_as042.py
 ```
 
 Expected result: `SUMMARY: 16/16 PASS`.
+
+## Correction notice (9 December 2026)
+
+An error was found in the automated SIMBAD lookup used across this programme: it could miss existing identifications. Every catalogue object from this study has now been re-checked against SIMBAD within 3 arcseconds. Of the 7 objects with a specific SIMBAD type or at least five references: **3** are already known in the literature as the same kind of object and are now listed as independent recoveries, not discoveries; **4** are catalogued objects for which this study reports a property not listed in SIMBAD; their status is unchanged and the prior designation is credited below. Objects marked as named in the original text were already identified by a prior designation in this paper; for those, only the catalogue label changes. The text, tables and figures of this release are otherwise unchanged from the original publication. Machine-readable copy: `tables/prior_identifications_20261209.csv`. The corrected object catalogue is at https://slopdealer.com/research/catalog/.
+
+| Gaia DR4 source ID | Name in this study | SIMBAD identifier | SIMBAD type | References | Status and note |
+| --- | --- | --- | --- | --- | --- |
+| `3907304067554900480` | RX J1223.1+1100 (DR4 3907304067554900480) | RX J1223.1+1100 | BL Lac object | 26 | **Known Object (Independent Recovery).** Already in the literature as BL Lac / blazar RX J1223.1+1100, Fermi 4FGL counterpart (SIMBAD: RX J1223.1+1100, 26 references). This row is an independent recovery, not a new discovery. Named in the original text as RX J1223.1+1100. |
+| `2883831365422878592` | SD-BLAZ J0551-3817 | 2MASS J05513713-3817109 | BL Lac object | 4 | **Known Object (Independent Recovery).** Already in the literature as BL Lac Swift J055137.6-381713 in WISE blazar catalogues (SIMBAD: 2MASS J05513713-3817109, 4 references). This row is an independent recovery, not a new discovery. |
+| `2584470667420779392` | SD-QSO J0102+1245 | WISEA J010213.31+124523.9 | quasar | 2 | **Known Object (Independent Recovery).** Already in the literature as luminous high-redshift quasar from the Extremely Luminous Quasar Survey (SIMBAD: WISEA J010213.31+124523.9, 2 references). This row is an independent recovery, not a new discovery. |
+| `3480585627744747008` | SD-CLAGN J1143-2946 | 2MASS J11431055-2946381 | active galactic nucleus | 4 | Status unchanged. |
+| `4937805599632291456` | SD-CLAGN J0209-4958 | Gaia DR3 4937805599632291456 | active galactic nucleus | 1 | Status unchanged. |
+| `6482533026214592896` | SD-CLAGN J2049-4656 | Gaia DR3 6482533026214592896 | active galactic nucleus | 1 | Status unchanged. |
+| `1097272133045271296` | SD-QSO J0821+6841 | Gaia DR3 1097272133045271296 | active galactic nucleus | 1 | Status unchanged. |
